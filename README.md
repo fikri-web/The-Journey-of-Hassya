@@ -1,7 +1,7 @@
 # LogicLabs 🎓✨
 > **Sebuah Game Visual Novel Interaktif & Simulasi Logika Kehidupan Mahasiswa Rantau**
 
-![LogicLabs Banner](logiclabs_banner.png)
+![LogicLabs Banner](logiclabs_banner.jpg)
 
 [![Ren'Py Version](https://img.shields.io/badge/Engine-Ren'Py%208.x-blueviolet?style=for-the-badge&logo=python)](https://www.renpy.org/)
 [![Game Version](https://img.shields.io/badge/Version-1.0-blue?style=for-the-badge)](https://github.com/)
