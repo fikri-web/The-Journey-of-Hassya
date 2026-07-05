@@ -1,7 +1,7 @@
-# LogicLabs 🎓✨
+# The Journey of Hassya 🎓✨
 > **Sebuah Game Visual Novel Interaktif & Simulasi Logika Kehidupan Mahasiswa Rantau**
 
-![LogicLabs Banner](logiclabs_banner.jpg)
+![The Journey of Hassya Banner](logiclabs_banner.jpg)
 
 [![Ren'Py Version](https://img.shields.io/badge/Engine-Ren'Py%208.x-blueviolet?style=for-the-badge&logo=python)](https://www.renpy.org/)
 [![Game Version](https://img.shields.io/badge/Version-1.0-blue?style=for-the-badge)](https://github.com/)
@@ -12,7 +12,7 @@
 
 ## 📖 Sinopsis
 
-**LogicLabs** mengisahkan tentang **Hassya**, seorang mahasiswi baru (maba) asal Jakarta yang harus memulai lembaran hidup baru sebagai anak rantau di Semarang. Menjadi mahasiswa mandiri ternyata tidak semudah membalikkan telapak tangan. Dari urusan memilih bus, mengatur keuangan makan sehari-hari, hingga menghadapi dosen di kampus baru, semua membutuhkan keputusan yang logis dan matang.
+**The Journey of Hassya** mengisahkan tentang **Hassya**, seorang mahasiswi baru (maba) asal Jakarta yang harus memulai lembaran hidup baru sebagai anak rantau di Semarang. Menjadi mahasiswa mandiri ternyata tidak semudah membalikkan telapak tangan. Dari urusan memilih bus, mengatur keuangan makan sehari-hari, hingga menghadapi dosen di kampus baru, semua membutuhkan keputusan yang logis dan matang.
 
 Apakah kamu bisa membantu Hassya bertahan hidup di kota rantauan dan lulus tantangan akademis, atau justru terjebak dalam keputusan impulsif yang berakhir dengan kegagalan (*Game Over*)?
 
@@ -54,7 +54,7 @@ Permainan ini dibagi menjadi **3 Babak Utama**:
 Berikut adalah struktur folder utama dari proyek game ini:
 
 ```bash
-LogicLabs/
+The-Journey-of-Hassya/ (LogicLabs/)
 │
 ├── game/                    # Seluruh aset game dan script Ren'Py
 │   ├── audio/               # Musik latar (BGM) & Sound Effects (SFX)
@@ -80,9 +80,9 @@ Untuk memainkan atau memodifikasi game ini di komputer kamu, ikuti langkah-langk
 2.  **Clone / Ekstrak Repositori**:
     Letakkan folder `LogicLabs` ke dalam direktori proyek Ren'Py kamu (biasanya dikonfigurasi di Ren'Py Launcher).
 3.  **Buka Ren'Py Launcher**:
-    Buka aplikasi Ren'Py, secara otomatis game `LogicLabs` akan terdeteksi di daftar proyek.
+    Buka aplikasi Ren'Py, secara otomatis game `The Journey of Hassya` (atau nama foldernya `LogicLabs`) akan terdeteksi di daftar proyek.
 4.  **Jalankan Game**:
-    Pilih proyek `LogicLabs`, lalu klik **Launch Project** untuk mulai bermain.
+    Pilih proyek tersebut, lalu klik **Launch Project** untuk mulai bermain.
 
 ---
 
